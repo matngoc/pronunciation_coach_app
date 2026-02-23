@@ -1,0 +1,1002 @@
+[
+  {
+    "audio_file": "audio_01.wav",
+    "reference_text": "Hello, welcome to our English learning dataset.",
+    "latency": 22.180789709091187,
+    "model_output": {
+      "reference_text": "Hello, welcome to our English learning dataset.",
+      "transcript": " Hello, welcome to our English Learning dataset.",
+      "transcript_ipa": "hɛˈloʊ, ˈwɛlkəm tɪ ɑr ˈɪŋlɪʃ ˈlərnɪŋ ˈdeɪtəˌsɛt.",
+      "word_pairs": [
+        [
+          "Hello,",
+          "Hello,"
+        ],
+        [
+          "welcome",
+          "welcome"
+        ],
+        [
+          "to",
+          "to"
+        ],
+        [
+          "our",
+          "our"
+        ],
+        [
+          "English",
+          "English"
+        ],
+        [
+          "learning",
+          "Learning"
+        ],
+        [
+          "dataset.",
+          "dataset."
+        ]
+      ],
+      "word_pairs_ipa": [
+        [
+          "hɛˈloʊ,",
+          "hɛˈloʊ,"
+        ],
+        [
+          "ˈwɛlkəm",
+          "ˈwɛlkəm"
+        ],
+        [
+          "tɪ",
+          "tɪ"
+        ],
+        [
+          "ɑr",
+          "ɑr"
+        ],
+        [
+          "ˈɪŋlɪʃ",
+          "ˈɪŋlɪʃ"
+        ],
+        [
+          "ˈlərnɪŋ",
+          "ˈlərnɪŋ"
+        ],
+        [
+          "ˈdeɪtəˌsɛt.",
+          "ˈdeɪtəˌsɛt."
+        ]
+      ],
+      "overall_accuracy": 100.0,
+      "word_accuracies": [
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0
+      ],
+      "categories": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "audio_file": "audio_02.wav",
+    "reference_text": "The weather today is sunny and pleasant.",
+    "latency": 5.85634183883667,
+    "model_output": {
+      "reference_text": "The weather today is sunny and pleasant.",
+      "transcript": " But whether today is sunny and pleasant",
+      "transcript_ipa": "bət ˈwɛðər təˈdeɪ ɪz ˈsəni ənd ˈplɛzənt",
+      "word_pairs": [
+        [
+          "The",
+          "But"
+        ],
+        [
+          "weather",
+          "whether"
+        ],
+        [
+          "today",
+          "today"
+        ],
+        [
+          "is",
+          "is"
+        ],
+        [
+          "sunny",
+          "sunny"
+        ],
+        [
+          "and",
+          "and"
+        ],
+        [
+          "pleasant.",
+          "pleasant"
+        ]
+      ],
+      "word_pairs_ipa": [
+        [
+          "ðə",
+          "bət"
+        ],
+        [
+          "ˈwɛðər",
+          "ˈwɛðər"
+        ],
+        [
+          "təˈdeɪ",
+          "təˈdeɪ"
+        ],
+        [
+          "ɪz",
+          "ɪz"
+        ],
+        [
+          "ˈsəni",
+          "ˈsəni"
+        ],
+        [
+          "ənd",
+          "ənd"
+        ],
+        [
+          "ˈplɛzənt.",
+          "ˈplɛzənt"
+        ]
+      ],
+      "overall_accuracy": 94.0,
+      "word_accuracies": [
+        0.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0
+      ],
+      "categories": [
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "audio_file": "audio_03.wav",
+    "reference_text": "I enjoy traveling to new places around the world.",
+    "latency": 5.9004199504852295,
+    "model_output": {
+      "reference_text": "I enjoy traveling to new places around the world.",
+      "transcript": " I enjoy travelling to new places around the world.",
+      "transcript_ipa": "aɪ ˌɛnˈʤɔɪ ˈtrævəlɪŋ tɪ nu ˈpleɪsɪz əraʊnd ðə wərld.",
+      "word_pairs": [
+        [
+          "I",
+          "I"
+        ],
+        [
+          "enjoy",
+          "enjoy"
+        ],
+        [
+          "traveling",
+          "travelling"
+        ],
+        [
+          "to",
+          "to"
+        ],
+        [
+          "new",
+          "new"
+        ],
+        [
+          "places",
+          "places"
+        ],
+        [
+          "around",
+          "around"
+        ],
+        [
+          "the",
+          "the"
+        ],
+        [
+          "world.",
+          "world."
+        ]
+      ],
+      "word_pairs_ipa": [
+        [
+          "aɪ",
+          "aɪ"
+        ],
+        [
+          "ˌɛnˈʤɔɪ",
+          "ˌɛnˈʤɔɪ"
+        ],
+        [
+          "ˈtrævəlɪŋ",
+          "ˈtrævəlɪŋ"
+        ],
+        [
+          "tɪ",
+          "tɪ"
+        ],
+        [
+          "nu",
+          "nu"
+        ],
+        [
+          "ˈpleɪsɪz",
+          "ˈpleɪsɪz"
+        ],
+        [
+          "əraʊnd",
+          "əraʊnd"
+        ],
+        [
+          "ðə",
+          "ðə"
+        ],
+        [
+          "wərld.",
+          "wərld."
+        ]
+      ],
+      "overall_accuracy": 100.0,
+      "word_accuracies": [
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0
+      ],
+      "categories": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "audio_file": "audio_04.wav",
+    "reference_text": "Artificial intelligence is changing modern technology.",
+    "latency": 5.6453423500061035,
+    "model_output": {
+      "reference_text": "Artificial intelligence is changing modern technology.",
+      "transcript": " artificial intelligence is changing modern technology.",
+      "transcript_ipa": "ˌɑrtəˈfɪʃəl ˌɪnˈtɛləʤəns ɪz ˈʧeɪnʤɪŋ ˈmɑdərn tɛkˈnɑləʤi.",
+      "word_pairs": [
+        [
+          "Artificial",
+          "artificial"
+        ],
+        [
+          "intelligence",
+          "intelligence"
+        ],
+        [
+          "is",
+          "is"
+        ],
+        [
+          "changing",
+          "changing"
+        ],
+        [
+          "modern",
+          "modern"
+        ],
+        [
+          "technology.",
+          "technology."
+        ]
+      ],
+      "word_pairs_ipa": [
+        [
+          "ˌɑrtəˈfɪʃəl",
+          "ˌɑrtəˈfɪʃəl"
+        ],
+        [
+          "ˌɪnˈtɛləʤəns",
+          "ˌɪnˈtɛləʤəns"
+        ],
+        [
+          "ɪz",
+          "ɪz"
+        ],
+        [
+          "ˈʧeɪnʤɪŋ",
+          "ˈʧeɪnʤɪŋ"
+        ],
+        [
+          "ˈmɑdərn",
+          "ˈmɑdərn"
+        ],
+        [
+          "tɛkˈnɑləʤi.",
+          "tɛkˈnɑləʤi."
+        ]
+      ],
+      "overall_accuracy": 100.0,
+      "word_accuracies": [
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0
+      ],
+      "categories": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "audio_file": "audio_05.wav",
+    "reference_text": "Please remember to drink enough water every day.",
+    "latency": 5.864703178405762,
+    "model_output": {
+      "reference_text": "Please remember to drink enough water every day.",
+      "transcript": " Please remember to drink enough water every day.",
+      "transcript_ipa": "pliz rɪˈmɛmbər tɪ drɪŋk ɪˈnəf ˈwɔtər ˈɛvəri deɪ.",
+      "word_pairs": [
+        [
+          "Please",
+          "Please"
+        ],
+        [
+          "remember",
+          "remember"
+        ],
+        [
+          "to",
+          "to"
+        ],
+        [
+          "drink",
+          "drink"
+        ],
+        [
+          "enough",
+          "enough"
+        ],
+        [
+          "water",
+          "water"
+        ],
+        [
+          "every",
+          "every"
+        ],
+        [
+          "day.",
+          "day."
+        ]
+      ],
+      "word_pairs_ipa": [
+        [
+          "pliz",
+          "pliz"
+        ],
+        [
+          "rɪˈmɛmbər",
+          "rɪˈmɛmbər"
+        ],
+        [
+          "tɪ",
+          "tɪ"
+        ],
+        [
+          "drɪŋk",
+          "drɪŋk"
+        ],
+        [
+          "ɪˈnəf",
+          "ɪˈnəf"
+        ],
+        [
+          "ˈwɔtər",
+          "ˈwɔtər"
+        ],
+        [
+          "ˈɛvəri",
+          "ˈɛvəri"
+        ],
+        [
+          "deɪ.",
+          "deɪ."
+        ]
+      ],
+      "overall_accuracy": 100.0,
+      "word_accuracies": [
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0
+      ],
+      "categories": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "audio_file": "audio_06.wav",
+    "reference_text": "She is reading a very interesting book right now.",
+    "latency": 6.58225679397583,
+    "model_output": {
+      "reference_text": "She is reading a very interesting book right now.",
+      "transcript": " She is reading a very interesting book right now.",
+      "transcript_ipa": "ʃi ɪz ˈrɛdɪŋ ə ˈvɛri ˈɪntəˌrɛstɪŋ bʊk raɪt naʊ.",
+      "word_pairs": [
+        [
+          "She",
+          "She"
+        ],
+        [
+          "is",
+          "is"
+        ],
+        [
+          "reading",
+          "reading"
+        ],
+        [
+          "a",
+          "a"
+        ],
+        [
+          "very",
+          "very"
+        ],
+        [
+          "interesting",
+          "interesting"
+        ],
+        [
+          "book",
+          "book"
+        ],
+        [
+          "right",
+          "right"
+        ],
+        [
+          "now.",
+          "now."
+        ]
+      ],
+      "word_pairs_ipa": [
+        [
+          "ʃi",
+          "ʃi"
+        ],
+        [
+          "ɪz",
+          "ɪz"
+        ],
+        [
+          "ˈrɛdɪŋ",
+          "ˈrɛdɪŋ"
+        ],
+        [
+          "ə",
+          "ə"
+        ],
+        [
+          "ˈvɛri",
+          "ˈvɛri"
+        ],
+        [
+          "ˈɪntəˌrɛstɪŋ",
+          "ˈɪntəˌrɛstɪŋ"
+        ],
+        [
+          "bʊk",
+          "bʊk"
+        ],
+        [
+          "raɪt",
+          "raɪt"
+        ],
+        [
+          "naʊ.",
+          "naʊ."
+        ]
+      ],
+      "overall_accuracy": 100.0,
+      "word_accuracies": [
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0
+      ],
+      "categories": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "audio_file": "audio_07.wav",
+    "reference_text": "Learning English requires practice and patience.",
+    "latency": 5.765584707260132,
+    "model_output": {
+      "reference_text": "Learning English requires practice and patience.",
+      "transcript": " Learning English requires practice and patience.",
+      "transcript_ipa": "ˈlərnɪŋ ˈɪŋlɪʃ rikˈwaɪərz ˈpræktɪs ənd ˈpeɪʃəns.",
+      "word_pairs": [
+        [
+          "Learning",
+          "Learning"
+        ],
+        [
+          "English",
+          "English"
+        ],
+        [
+          "requires",
+          "requires"
+        ],
+        [
+          "practice",
+          "practice"
+        ],
+        [
+          "and",
+          "and"
+        ],
+        [
+          "patience.",
+          "patience."
+        ]
+      ],
+      "word_pairs_ipa": [
+        [
+          "ˈlərnɪŋ",
+          "ˈlərnɪŋ"
+        ],
+        [
+          "ˈɪŋlɪʃ",
+          "ˈɪŋlɪʃ"
+        ],
+        [
+          "rikˈwaɪərz",
+          "rikˈwaɪərz"
+        ],
+        [
+          "ˈpræktɪs",
+          "ˈpræktɪs"
+        ],
+        [
+          "ənd",
+          "ənd"
+        ],
+        [
+          "ˈpeɪʃəns.",
+          "ˈpeɪʃəns."
+        ]
+      ],
+      "overall_accuracy": 100.0,
+      "word_accuracies": [
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0
+      ],
+      "categories": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "audio_file": "audio_08.wav",
+    "reference_text": "This is a short audio sample for testing speech models.",
+    "latency": 6.188470125198364,
+    "model_output": {
+      "reference_text": "This is a short audio sample for testing speech models.",
+      "transcript": " This is a short audio sample for testing speech models.",
+      "transcript_ipa": "ðɪs ɪz ə ʃɔrt ˈɑdiˌoʊ ˈsæmpəl fər ˈtɛstɪŋ spiʧ ˈmɑdəlz.",
+      "word_pairs": [
+        [
+          "This",
+          "This"
+        ],
+        [
+          "is",
+          "is"
+        ],
+        [
+          "a",
+          "a"
+        ],
+        [
+          "short",
+          "short"
+        ],
+        [
+          "audio",
+          "audio"
+        ],
+        [
+          "sample",
+          "sample"
+        ],
+        [
+          "for",
+          "for"
+        ],
+        [
+          "testing",
+          "testing"
+        ],
+        [
+          "speech",
+          "speech"
+        ],
+        [
+          "models.",
+          "models."
+        ]
+      ],
+      "word_pairs_ipa": [
+        [
+          "ðɪs",
+          "ðɪs"
+        ],
+        [
+          "ɪz",
+          "ɪz"
+        ],
+        [
+          "ə",
+          "ə"
+        ],
+        [
+          "ʃɔrt",
+          "ʃɔrt"
+        ],
+        [
+          "ˈɑdiˌoʊ",
+          "ˈɑdiˌoʊ"
+        ],
+        [
+          "ˈsæmpəl",
+          "ˈsæmpəl"
+        ],
+        [
+          "fər",
+          "fər"
+        ],
+        [
+          "ˈtɛstɪŋ",
+          "ˈtɛstɪŋ"
+        ],
+        [
+          "spiʧ",
+          "spiʧ"
+        ],
+        [
+          "ˈmɑdəlz.",
+          "ˈmɑdəlz."
+        ]
+      ],
+      "overall_accuracy": 100.0,
+      "word_accuracies": [
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0
+      ],
+      "categories": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "audio_file": "audio_09.wav",
+    "reference_text": "The train will arrive at the station in five minutes.",
+    "latency": 6.022894859313965,
+    "model_output": {
+      "reference_text": "The train will arrive at the station in five minutes.",
+      "transcript": " The train will arrive at the station in 5 minutes.",
+      "transcript_ipa": "ðə treɪn wɪl əraɪv æt ðə ˈsteɪʃən ɪn 5 ˈmɪnəts.",
+      "word_pairs": [
+        [
+          "The",
+          "The"
+        ],
+        [
+          "train",
+          "train"
+        ],
+        [
+          "will",
+          "will"
+        ],
+        [
+          "arrive",
+          "arrive"
+        ],
+        [
+          "at",
+          "at"
+        ],
+        [
+          "the",
+          "the"
+        ],
+        [
+          "station",
+          "station"
+        ],
+        [
+          "in",
+          "in"
+        ],
+        [
+          "five",
+          "5"
+        ],
+        [
+          "minutes.",
+          "minutes."
+        ]
+      ],
+      "word_pairs_ipa": [
+        [
+          "ðə",
+          "ðə"
+        ],
+        [
+          "treɪn",
+          "treɪn"
+        ],
+        [
+          "wɪl",
+          "wɪl"
+        ],
+        [
+          "əraɪv",
+          "əraɪv"
+        ],
+        [
+          "æt",
+          "æt"
+        ],
+        [
+          "ðə",
+          "ðə"
+        ],
+        [
+          "ˈsteɪʃən",
+          "ˈsteɪʃən"
+        ],
+        [
+          "ɪn",
+          "ɪn"
+        ],
+        [
+          "faɪv",
+          "5"
+        ],
+        [
+          "ˈmɪnəts.",
+          "ˈmɪnəts."
+        ]
+      ],
+      "overall_accuracy": 90.0,
+      "word_accuracies": [
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        0.0,
+        100.0
+      ],
+      "categories": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0
+      ]
+    }
+  },
+  {
+    "audio_file": "audio_10.wav",
+    "reference_text": "Thank you for listening, and have a great day.",
+    "latency": 5.985995054244995,
+    "model_output": {
+      "reference_text": "Thank you for listening, and have a great day.",
+      "transcript": " Thank you for listening and have a great May!",
+      "transcript_ipa": "θæŋk ju fər ˈlɪsənɪŋ ənd hæv ə greɪt meɪ!",
+      "word_pairs": [
+        [
+          "Thank",
+          "Thank"
+        ],
+        [
+          "you",
+          "you"
+        ],
+        [
+          "for",
+          "for"
+        ],
+        [
+          "listening,",
+          "listening"
+        ],
+        [
+          "and",
+          "and"
+        ],
+        [
+          "have",
+          "have"
+        ],
+        [
+          "a",
+          "a"
+        ],
+        [
+          "great",
+          "great"
+        ],
+        [
+          "day.",
+          "May!"
+        ]
+      ],
+      "word_pairs_ipa": [
+        [
+          "θæŋk",
+          "θæŋk"
+        ],
+        [
+          "ju",
+          "ju"
+        ],
+        [
+          "fər",
+          "fər"
+        ],
+        [
+          "ˈlɪsənɪŋ,",
+          "ˈlɪsənɪŋ"
+        ],
+        [
+          "ənd",
+          "ənd"
+        ],
+        [
+          "hæv",
+          "hæv"
+        ],
+        [
+          "ə",
+          "ə"
+        ],
+        [
+          "greɪt",
+          "greɪt"
+        ],
+        [
+          "deɪ.",
+          "meɪ!"
+        ]
+      ],
+      "overall_accuracy": 97.0,
+      "word_accuracies": [
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        66.66666666666666
+      ],
+      "categories": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  }
+]

@@ -1,0 +1,818 @@
+[
+  {
+    "word": {
+      "text": "cat",
+      "audio": "https://audio.example.com/cat.mp3",
+      "check_rule": [
+        {
+          "type": "contains_or",
+          "sequence": "k"
+        },
+        {
+          "type": "contains_and",
+          "sequence": "kæt"
+        }
+      ],
+      "id": 1
+    }
+  },
+  {
+    "word": {
+      "text": "dog",
+      "audio": "https://audio.example.com/dog.mp3",
+      "check_rule": [
+        {
+          "type": "contains_or",
+          "sequence": "d"
+        },
+        {
+          "type": "contains_and",
+          "sequence": "dɔɡ"
+        }
+      ],
+      "id": 2
+    }
+  },
+  {
+    "word": {
+      "text": "fish",
+      "audio": "https://audio.example.com/fish.mp3",
+      "check_rule": [
+        {
+          "type": "contains_or",
+          "sequence": "f"
+        },
+        {
+          "type": "contains_and",
+          "sequence": "fɪʃ"
+        }
+      ],
+      "id": 3
+    }
+  },
+  {
+    "word": {
+      "text": "book",
+      "audio": "https://audio.example.com/book.mp3",
+      "check_rule": [
+        {
+          "type": "contains_or",
+          "sequence": "b"
+        },
+        {
+          "type": "contains_and",
+          "sequence": "bʊk"
+        }
+      ],
+      "id": 4
+    }
+  },
+  {
+    "word": {
+      "text": "pen",
+      "audio": "https://audio.example.com/pen.mp3",
+      "check_rule": [
+        {
+          "type": "contains_or",
+          "sequence": "p"
+        },
+        {
+          "type": "contains_and",
+          "sequence": "pɛn"
+        }
+      ],
+      "id": 5
+    }
+  },
+  {
+    "word": {
+      "text": "sun",
+      "audio": "https://audio.example.com/sun.mp3",
+      "check_rule": [
+        {
+          "type": "contains_or",
+          "sequence": "s"
+        },
+        {
+          "type": "contains_and",
+          "sequence": "sʌn"
+        }
+      ],
+      "id": 6
+    }
+  },
+  {
+    "word": {
+      "text": "moon",
+      "audio": "https://audio.example.com/moon.mp3",
+      "check_rule": [
+        {
+          "type": "contains_or",
+          "sequence": "m"
+        },
+        {
+          "type": "contains_and",
+          "sequence": "muːn"
+        }
+      ],
+      "id": 7
+    }
+  },
+  {
+    "word": {
+      "text": "red",
+      "audio": "https://audio.example.com/red.mp3",
+      "check_rule": [
+        {
+          "type": "contains_or",
+          "sequence": "r"
+        },
+        {
+          "type": "contains_and",
+          "sequence": "rɛd"
+        }
+      ],
+      "id": 8
+    }
+  },
+  {
+    "word": {
+      "text": "blue",
+      "audio": "https://audio.example.com/blue.mp3",
+      "check_rule": [
+        {
+          "type": "contains_or",
+          "sequence": "b"
+        },
+        {
+          "type": "contains_and",
+          "sequence": "bluː"
+        }
+      ],
+      "id": 9
+    }
+  },
+  {
+    "word": {
+      "text": "green",
+      "audio": "https://audio.example.com/green.mp3",
+      "check_rule": [
+        {
+          "type": "contains_or",
+          "sequence": "ɡ"
+        },
+        {
+          "type": "contains_and",
+          "sequence": "ɡriːn"
+        }
+      ],
+      "id": 10
+    }
+  },
+  {
+    "word": {
+      "text": "tree",
+      "audio": "https://audio.example.com/tree.mp3",
+      "check_rule": [
+        {
+          "type": "contains_or",
+          "sequence": "t"
+        },
+        {
+          "type": "contains_and",
+          "sequence": "triː"
+        }
+      ],
+      "id": 11
+    }
+  },
+  {
+    "word": {
+      "text": "milk",
+      "audio": "https://audio.example.com/milk.mp3",
+      "check_rule": [
+        {
+          "type": "contains_or",
+          "sequence": "m"
+        },
+        {
+          "type": "contains_and",
+          "sequence": "mɪlk"
+        }
+      ],
+      "id": 12
+    }
+  },
+  {
+    "word": {
+      "text": "bread",
+      "audio": "https://audio.example.com/bread.mp3",
+      "check_rule": [
+        {
+          "type": "contains_or",
+          "sequence": "b"
+        },
+        {
+          "type": "contains_and",
+          "sequence": "brɛd"
+        }
+      ],
+      "id": 13
+    }
+  },
+  {
+    "word": {
+      "text": "water",
+      "audio": "https://audio.example.com/water.mp3",
+      "check_rule": [
+        {
+          "type": "contains_or",
+          "sequence": "w"
+        },
+        {
+          "type": "contains_and",
+          "sequence": "ˈwɔːtər"
+        }
+      ],
+      "id": 14
+    }
+  },
+  {
+    "word": {
+      "text": "tea",
+      "audio": "https://audio.example.com/tea.mp3",
+      "check_rule": [
+        {
+          "type": "contains_or",
+          "sequence": "t"
+        },
+        {
+          "type": "contains_and",
+          "sequence": "tiː"
+        }
+      ],
+      "id": 15
+    }
+  },
+  {
+    "word": {
+      "text": "coffee",
+      "audio": "https://audio.example.com/coffee.mp3",
+      "check_rule": [
+        {
+          "type": "contains_or",
+          "sequence": "k"
+        },
+        {
+          "type": "contains_and",
+          "sequence": "ˈkɒfi"
+        }
+      ],
+      "id": 16
+    }
+  },
+  {
+    "word": {
+      "text": "rice",
+      "audio": "https://audio.example.com/rice.mp3",
+      "check_rule": [
+        {
+          "type": "contains_or",
+          "sequence": "r"
+        },
+        {
+          "type": "contains_and",
+          "sequence": "raɪs"
+        }
+      ],
+      "id": 17
+    }
+  },
+  {
+    "word": {
+      "text": "egg",
+      "audio": "https://audio.example.com/egg.mp3",
+      "check_rule": [
+        {
+          "type": "contains_or",
+          "sequence": "ɛ"
+        },
+        {
+          "type": "contains_and",
+          "sequence": "ɛɡ"
+        }
+      ],
+      "id": 18
+    }
+  },
+  {
+    "word": {
+      "text": "apple",
+      "audio": "https://audio.example.com/apple.mp3",
+      "check_rule": [
+        {
+          "type": "contains_or",
+          "sequence": "æ"
+        },
+        {
+          "type": "contains_and",
+          "sequence": "ˈæpəl"
+        }
+      ],
+      "id": 19
+    }
+  },
+  {
+    "word": {
+      "text": "banana",
+      "audio": "https://audio.example.com/banana.mp3",
+      "check_rule": [
+        {
+          "type": "contains_or",
+          "sequence": "b"
+        },
+        {
+          "type": "contains_and",
+          "sequence": "bəˈnænə"
+        }
+      ],
+      "id": 20
+    }
+  },
+  {
+    "word": {
+      "text": "orange",
+      "audio": "https://audio.example.com/orange.mp3",
+      "check_rule": [
+        {
+          "type": "contains_or",
+          "sequence": "ɒ"
+        },
+        {
+          "type": "contains_and",
+          "sequence": "ˈɒrɪndʒ"
+        }
+      ],
+      "id": 21
+    }
+  },
+  {
+    "word": {
+      "text": "chair",
+      "audio": "https://audio.example.com/chair.mp3",
+      "check_rule": [
+        {
+          "type": "contains_or",
+          "sequence": "tʃ"
+        },
+        {
+          "type": "contains_and",
+          "sequence": "tʃɛər"
+        }
+      ],
+      "id": 22
+    }
+  },
+  {
+    "word": {
+      "text": "table",
+      "audio": "https://audio.example.com/table.mp3",
+      "check_rule": [
+        {
+          "type": "contains_or",
+          "sequence": "t"
+        },
+        {
+          "type": "contains_and",
+          "sequence": "ˈteɪbəl"
+        }
+      ],
+      "id": 23
+    }
+  },
+  {
+    "word": {
+      "text": "phone",
+      "audio": "https://audio.example.com/phone.mp3",
+      "check_rule": [
+        {
+          "type": "contains_or",
+          "sequence": "f"
+        },
+        {
+          "type": "contains_and",
+          "sequence": "foʊn"
+        }
+      ],
+      "id": 24
+    }
+  },
+  {
+    "word": {
+      "text": "house",
+      "audio": "https://audio.example.com/house.mp3",
+      "check_rule": [
+        {
+          "type": "contains_or",
+          "sequence": "h"
+        },
+        {
+          "type": "contains_and",
+          "sequence": "haʊs"
+        }
+      ],
+      "id": 25
+    }
+  },
+  {
+    "word": {
+      "text": "car",
+      "audio": "https://audio.example.com/car.mp3",
+      "check_rule": [
+        {
+          "type": "contains_or",
+          "sequence": "k"
+        },
+        {
+          "type": "contains_and",
+          "sequence": "kɑːr"
+        }
+      ],
+      "id": 26
+    }
+  },
+  {
+    "word": {
+      "text": "bus",
+      "audio": "https://audio.example.com/bus.mp3",
+      "check_rule": [
+        {
+          "type": "contains_or",
+          "sequence": "b"
+        },
+        {
+          "type": "contains_and",
+          "sequence": "bʌs"
+        }
+      ],
+      "id": 27
+    }
+  },
+  {
+    "word": {
+      "text": "train",
+      "audio": "https://audio.example.com/train.mp3",
+      "check_rule": [
+        {
+          "type": "contains_or",
+          "sequence": "t"
+        },
+        {
+          "type": "contains_and",
+          "sequence": "treɪn"
+        }
+      ],
+      "id": 28
+    }
+  },
+  {
+    "word": {
+      "text": "road",
+      "audio": "https://audio.example.com/road.mp3",
+      "check_rule": [
+        {
+          "type": "contains_or",
+          "sequence": "r"
+        },
+        {
+          "type": "contains_and",
+          "sequence": "roʊd"
+        }
+      ],
+      "id": 29
+    }
+  },
+  {
+    "word": {
+      "text": "school",
+      "audio": "https://audio.example.com/school.mp3",
+      "check_rule": [
+        {
+          "type": "contains_or",
+          "sequence": "s"
+        },
+        {
+          "type": "contains_and",
+          "sequence": "skuːl"
+        }
+      ],
+      "id": 30
+    }
+  },
+  {
+    "word": {
+      "text": "class",
+      "audio": "https://audio.example.com/class.mp3",
+      "check_rule": [
+        {
+          "type": "contains_or",
+          "sequence": "k"
+        },
+        {
+          "type": "contains_and",
+          "sequence": "klæs"
+        }
+      ],
+      "id": 31
+    }
+  },
+  {
+    "word": {
+      "text": "teacher",
+      "audio": "https://audio.example.com/teacher.mp3",
+      "check_rule": [
+        {
+          "type": "contains_or",
+          "sequence": "tʃ"
+        },
+        {
+          "type": "contains_and",
+          "sequence": "ˈtiːtʃər"
+        }
+      ],
+      "id": 32
+    }
+  },
+  {
+    "word": {
+      "text": "student",
+      "audio": "https://audio.example.com/student.mp3",
+      "check_rule": [
+        {
+          "type": "contains_or",
+          "sequence": "s"
+        },
+        {
+          "type": "contains_and",
+          "sequence": "ˈstuːdənt"
+        }
+      ],
+      "id": 33
+    }
+  },
+  {
+    "word": {
+      "text": "friend",
+      "audio": "https://audio.example.com/friend.mp3",
+      "check_rule": [
+        {
+          "type": "contains_or",
+          "sequence": "f"
+        },
+        {
+          "type": "contains_and",
+          "sequence": "frɛnd"
+        }
+      ],
+      "id": 34
+    }
+  },
+  {
+    "word": {
+      "text": "family",
+      "audio": "https://audio.example.com/family.mp3",
+      "check_rule": [
+        {
+          "type": "contains_or",
+          "sequence": "f"
+        },
+        {
+          "type": "contains_and",
+          "sequence": "ˈfæməli"
+        }
+      ],
+      "id": 35
+    }
+  },
+  {
+    "word": {
+      "text": "happy",
+      "audio": "https://audio.example.com/happy.mp3",
+      "check_rule": [
+        {
+          "type": "contains_or",
+          "sequence": "h"
+        },
+        {
+          "type": "contains_and",
+          "sequence": "ˈhæpi"
+        }
+      ],
+      "id": 36
+    }
+  },
+  {
+    "word": {
+      "text": "sad",
+      "audio": "https://audio.example.com/sad.mp3",
+      "check_rule": [
+        {
+          "type": "contains_or",
+          "sequence": "s"
+        },
+        {
+          "type": "contains_and",
+          "sequence": "sæd"
+        }
+      ],
+      "id": 37
+    }
+  },
+  {
+    "word": {
+      "text": "big",
+      "audio": "https://audio.example.com/big.mp3",
+      "check_rule": [
+        {
+          "type": "contains_or",
+          "sequence": "b"
+        },
+        {
+          "type": "contains_and",
+          "sequence": "bɪɡ"
+        }
+      ],
+      "id": 38
+    }
+  },
+  {
+    "word": {
+      "text": "small",
+      "audio": "https://audio.example.com/small.mp3",
+      "check_rule": [
+        {
+          "type": "contains_or",
+          "sequence": "s"
+        },
+        {
+          "type": "contains_and",
+          "sequence": "smɔːl"
+        }
+      ],
+      "id": 39
+    }
+  },
+  {
+    "word": {
+      "text": "fast",
+      "audio": "https://audio.example.com/fast.mp3",
+      "check_rule": [
+        {
+          "type": "contains_or",
+          "sequence": "f"
+        },
+        {
+          "type": "contains_and",
+          "sequence": "fɑːst"
+        }
+      ],
+      "id": 40
+    }
+  },
+  {
+    "word": {
+      "text": "slow",
+      "audio": "https://audio.example.com/slow.mp3",
+      "check_rule": [
+        {
+          "type": "contains_or",
+          "sequence": "s"
+        },
+        {
+          "type": "contains_and",
+          "sequence": "sloʊ"
+        }
+      ],
+      "id": 41
+    }
+  },
+  {
+    "word": {
+      "text": "day",
+      "audio": "https://audio.example.com/day.mp3",
+      "check_rule": [
+        {
+          "type": "contains_or",
+          "sequence": "d"
+        },
+        {
+          "type": "contains_and",
+          "sequence": "deɪ"
+        }
+      ],
+      "id": 42
+    }
+  },
+  {
+    "word": {
+      "text": "night",
+      "audio": "https://audio.example.com/night.mp3",
+      "check_rule": [
+        {
+          "type": "contains_or",
+          "sequence": "n"
+        },
+        {
+          "type": "contains_and",
+          "sequence": "naɪt"
+        }
+      ],
+      "id": 43
+    }
+  },
+  {
+    "word": {
+      "text": "time",
+      "audio": "https://audio.example.com/time.mp3",
+      "check_rule": [
+        {
+          "type": "contains_or",
+          "sequence": "t"
+        },
+        {
+          "type": "contains_and",
+          "sequence": "taɪm"
+        }
+      ],
+      "id": 44
+    }
+  },
+  {
+    "word": {
+      "text": "work",
+      "audio": "https://audio.example.com/work.mp3",
+      "check_rule": [
+        {
+          "type": "contains_or",
+          "sequence": "w"
+        },
+        {
+          "type": "contains_and",
+          "sequence": "wɜːrk"
+        }
+      ],
+      "id": 45
+    }
+  },
+  {
+    "word": {
+      "text": "play",
+      "audio": "https://audio.example.com/play.mp3",
+      "check_rule": [
+        {
+          "type": "contains_or",
+          "sequence": "p"
+        },
+        {
+          "type": "contains_and",
+          "sequence": "pleɪ"
+        }
+      ],
+      "id": 46
+    }
+  },
+  {
+    "word": {
+      "text": "run",
+      "audio": "https://audio.example.com/run.mp3",
+      "check_rule": [
+        {
+          "type": "contains_or",
+          "sequence": "r"
+        },
+        {
+          "type": "contains_and",
+          "sequence": "rʌn"
+        }
+      ],
+      "id": 47
+    }
+  },
+  {
+    "word": {
+      "text": "walk",
+      "audio": "https://audio.example.com/walk.mp3",
+      "check_rule": [
+        {
+          "type": "contains_or",
+          "sequence": "w"
+        },
+        {
+          "type": "contains_and",
+          "sequence": "wɔːk"
+        }
+      ],
+      "id": 48
+    }
+  }
+]
